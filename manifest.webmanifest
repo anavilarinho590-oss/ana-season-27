@@ -1,0 +1,17 @@
+{
+  "name": "ana’s season 27",
+  "short_name": "season 27",
+  "description": "Planner digital da ana: ano, mês, semana, dia, hábitos, saúde, finanças, metas e memórias.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFF6F1",
+  "theme_color": "#FCE4EE",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
